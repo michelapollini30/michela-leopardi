@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mappa dei Luoghi - Giacomo Leopardi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+</head>
+<body>
+
+<div class="hamburger-menu" onclick="toggleSidebar()">
+    <div class="hamburger-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<div class="sidebar" id="sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">×</button>
+    <h2>Menu</h2>
+    <ul>
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="collezione.html"><i class="fa-solid fa-book"></i> La collezione</a></li>
+        <li><a href="vita.html"><i class="fa-solid fa-user"></i> La vita di Giacomo Leopardi</a></li>
+        <li><a href="mappa.html"><i class="fa-solid fa-map-location-dot"></i> Esplora i luoghi</a></li>
+        <li><a href="timeline.html"><i class="fa-solid fa-clock"></i> Naviga nel tempo</a></li>
+        <li><a href="dati.html"><i class="fa-solid fa-chart-simple"></i> Dati</a></li>
+    </ul>
+</div>
+
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<header>
+    <h1>I Luoghi di Giacomo Leopardi</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="collezione.html">La collezione</a>
+    <a href="vita.html">La vita</a>
+    <a href="mappa.html">I luoghi</a>
+    <a href="timeline.html">Naviga nel tempo</a>
+    <a href="dati.html">Dati</a>
+</nav>
+
+<div class="map-intro">
+    <h2>Mappa Interattiva</h2>
+    <p>
+        Esplora i luoghi che Leopardi visitò durante la sua vita. Clicca sui marker blu 
+        per scoprire quando ci visse e quali opere compose in ogni città.
+    </p>
+</div>
+
+<div class="map-container">
+    <div id="map"></div>
+</div>
+
+<div class="map-legend">
+    <h3>Luoghi visitati da Leopardi:</h3>
+    <ul>
+        <li><strong>Recanati</strong> - Città natale (1798-1837)</li>
+        <li><strong>Roma</strong> - Primo soggiorno (1822-1823)</li>
+        <li><strong>Milano</strong> - Breve permanenza (1825)</li>
+        <li><strong>Bologna</strong> - Lavoro editoriale (1825-1826)</li>
+        <li><strong>Firenze</strong> - Circoli culturali (1827-1828, 1830-1833)</li>
+        <li><strong>Pisa</strong> - Periodo sereno (1827-1828)</li>
+        <li><strong>Napoli</strong> - Ultimi anni (1833-1837)</li>
+    </ul>
+</div>
+
+<footer>
+    <div class="footer">
+        <p><a href="web-project-plan.html">Web Project Plan</a> | <a href="#" title="Credits">Credits</a> | <a href="#" title="Licenze">Licenze</a></p>
+        <p>© Copyright (c) 2026 by Michela Pollini.</p>
+    </div>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+
+function toggleSidebar() {
+    var sidebar = document.getElementById("sidebar");
+    var overlay = document.getElementById("overlay");
+    var hamburgerIcon = document.querySelector(".hamburger-icon");
+    
+    if (sidebar.classList.contains("active")) {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+        hamburgerIcon.style.display = "flex";
+    } else {
+        sidebar.classList.add("active");
+        overlay.classList.add("active");
+        hamburgerIcon.style.display = "none";
+    }
+}
+
+var map = L.map('map').setView([43.0, 12.5], 6);
+
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    attribution: '© OpenStreetMap contributors',
+    maxZoom: 18,
+    minZoom: 5
+}).addTo(map);
+
+var luoghi = [
+    {
+        nome: "Recanati",
+        lat: 43.4058,
+        lng: 13.5503,
+        periodo: "1798-1822, 1828-1830",
+        descrizione: "Città natale di Leopardi, dove trascorse la maggior parte della sua vita.",
+        opere: [
+            "L'infinito (1819)",
+            "Alla luna (1819)",
+            "La sera del dì di festa (1820)"
+        ]
+    },
+    {
+        nome: "Roma",
+        lat: 41.9028,
+        lng: 12.4964,
+        periodo: "1822-1823",
+        descrizione: "Primo soggiorno fuori Recanati. Rimase deluso dall'ambiente culturale romano.",
+        opere: []
+    },
+    {
+        nome: "Milano",
+        lat: 45.4642,
+        lng: 9.1900,
+        periodo: "1825",
+        descrizione: "Breve soggiorno nella capitale lombarda.",
+        opere: []
+    },
+    {
+        nome: "Bologna",
+        lat: 44.4949,
+        lng: 11.3426,
+        periodo: "1825-1826",
+        descrizione: "Lavorò come revisore di testi per l'editore Stella.",
+        opere: []
+    },
+    {
+        nome: "Firenze",
+        lat: 43.7696,
+        lng: 11.2558,
+        periodo: "1827-1828, 1830-1833",
+        descrizione: "Conobbe Manzoni e frequentò il circolo intellettuale del Gabinetto Vieusseux.",
+        opere: [
+            "Edizione dei Canti (1831)"
+        ]
+    },
+    {
+        nome: "Pisa",
+        lat: 43.7228,
+        lng: 10.4017,
+        periodo: "1827-1828",
+        descrizione: "Periodo di relativa serenità e intensa produzione poetica.",
+        opere: [
+            "A Silvia (1828)",
+            "Le ricordanze (1829)",
+            "La quiete dopo la tempesta (1829)",
+            "Il sabato del villaggio (1829)"
+        ]
+    },
+    {
+        nome: "Napoli",
+        lat: 40.8518,
+        lng: 14.2681,
+        periodo: "1833-1837",
+        descrizione: "Ultimi anni di vita. Qui morì il 14 giugno 1837, probabilmente di colera.",
+        opere: [
+            "La ginestra (1836)",
+            "Il tramonto della luna (1836)"
+        ]
+    }
+];
+
+luoghi.forEach(function(luogo) {
+    var marker = L.marker([luogo.lat, luogo.lng]).addTo(map);
+
+    var popupContent = "<div class='popup-content'>";
+    popupContent += "<h3>" + luogo.nome + "</h3>";
+    popupContent += "<p><strong>📅 Periodo:</strong> " + luogo.periodo + "</p>";
+    popupContent += "<p>" + luogo.descrizione + "</p>";
+
+    if (luogo.opere.length > 0) {
+        popupContent += "<p><strong>📖 Opere composte:</strong></p>";
+        popupContent += "<ul>";
+        luogo.opere.forEach(function(opera) {
+            popupContent += "<li>" + opera + "</li>";
+        });
+        popupContent += "</ul>";
+    }
+    
+    popupContent += "</div>";
+
+    marker.bindPopup(popupContent);
+});
+
+</script>
+</body>
+</html>

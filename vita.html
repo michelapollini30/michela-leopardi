@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vita di Giacomo Leopardi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<div class="hamburger-menu" onclick="toggleSidebar()">
+    <div class="hamburger-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<div class="sidebar" id="sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">×</button>
+    <h2>Menu</h2>
+    <ul>
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="collezione.html"><i class="fa-solid fa-book"></i> La collezione</a></li>
+        <li><a href="vita.html"><i class="fa-solid fa-user"></i> La vita di Giacomo Leopardi</a></li>
+        <li><a href="mappa.html"><i class="fa-solid fa-map-location-dot"></i> Esplora i luoghi</a></li>
+        <li><a href="timeline.html"><i class="fa-solid fa-clock"></i> Naviga nel tempo</a></li>
+        <li><a href="dati.html"><i class="fa-solid fa-chart-simple"></i> Dati</a></li>
+    </ul>
+</div>
+
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<header>
+    <h1>La Vita di Giacomo Leopardi</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="collezione.html">La collezione</a>
+    <a href="vita.html">La vita</a>
+    <a href="mappa.html">I luoghi</a>
+    <a href="timeline.html">Naviga nel tempo</a>
+    <a href="dati.html">Dati</a>
+</nav>
+
+<div class="biografia-intro">
+    <h2>Il Poeta dell'Infinito</h2>
+    <p>
+        Giacomo Leopardi (1798-1837) è considerato uno dei maggiori poeti della letteratura italiana. <br>
+        Nato a Recanati, nelle Marche, trascorse gran parte della sua vita tra studi intensi, 
+        malattia e una profonda riflessione sulla condizione umana.
+    </p>
+</div>
+
+<div class="image-gallery">
+    <div class="gallery-item">
+        <img src="IMG/ritrattomorelli.jpg" alt="Ritratto di Giacomo Leopardi">
+        <p class="caption">Giacomo Leopardi, ritratto a cura di Domenico Morelli</p>
+    </div>
+    <div class="gallery-item">
+        <img src="IMG/recanati.jpg" alt="Recanati">
+        <p class="caption">Recanati, città natale di Leopardi</p>
+    </div>
+    <div class="gallery-item">
+        <img src="IMG/biblioteca.jpg" alt="Biblioteca di Casa Leopardi">
+        <p class="caption">La biblioteca paterna dove studiò</p>
+    </div>
+</div>
+
+<div class="biografia-content">
+    <h3>Gli Anni Giovanili (1798-1822)</h3>
+    <p>
+        Giacomo Leopardi nacque il 29 giugno 1798 a Recanati, primogenito del conte Monaldo Leopardi 
+        e di Adelaide dei marchesi Antici. Crebbe in un ambiente conservatore e trascorse la giovinezza 
+        studiando intensamente nella ricca biblioteca paterna, dove acquisì una vasta cultura classica.
+
+    </p>
+    <p>
+        Tra il 1809 e il 1816 si dedicò a quelli che lui stesso definì "sette anni di studio matto e 
+        disperatissimo", che compromisero gravemente la sua salute. In questo periodo compose opere di carattere 
+        erudito e e traduzioni dal greco e dal latino.
+    </p>
+
+    <h3>La Conversione Letteraria e Filosofica</h3>
+    <p>
+        Intorno al 1819 Leopardi attraversò una profonda crisi personale e intellettuale, che egli stesso definì una “conversione”.<br>Si trattò di un cambiamento radicale nel suo modo di pensare e di scrivere, passò dagli studi eruditi 
+        alla composizione poetica.<br> Leopardi abbandonò gli studi puramente filologici per dedicarsi alla lirica, dando inizio alla stagione dei Canti.
+    </p>
+    <p>
+        La "conversione filosofica" lo portò a sviluppare una visione sempre più pessimistica dell’esistenza: iniziò a riflettere sul rapporto tra uomo e natura che, 
+        da benigna madre, divenne per lui matrigna indifferente alle sofferenze umane.<br>
+        Leopardi ritiene che l’infelicità sia una condizione inevitabile dell’essere umano, perché i desideri dell’uomo sono infiniti, mentre la realtà è limitata.<br>Queste riflessioni confluirono nello Zibaldone, grande diario intellettuale in cui raccolse pensieri, appunti e meditazioni filosofiche.
+    </p>
+
+    <h3>I Viaggi (1822-1837)</h3>
+    <p>
+        Nel 1822 Leopardi lasciò per la prima volta Recanati, recandosi a Roma, dove rimase deluso 
+        dall'ambiente culturale.<br> Questo viaggio segnò l’inizio di un periodo di spostamenti tra diverse città italiane, tra cui Milano, Bologna, Firenze, Pisa e Napoli.
+    </p>
+    <p>
+        A Firenze conobbe Alessandro Manzoni e frequentò il circolo del Gabinetto Vieusseux. 
+        A Pisa scrisse alcuni dei Grandi Idilli. Nel 1833 si trasferì a Napoli insieme all’amico Antonio Ranieri. Qui trascorse gli ultimi anni, segnati dall’aggravarsi delle sue condizioni di salute ma anche dalla composizione di opere fondamentali, tra cui <em>La ginestra</em>.<br> Morì a Napoli il 14 giugno 1837, a soli 38 anni.
+    </p>
+</div>
+
+<footer>
+    <div class="footer">
+    <p><a href="web-project-plan.html">Web Project Plan</a>|<a href="#" title="Credits">Credits</a> | <a href="#" title="Licenze">Licenze</a></p>
+    <p>© Copyright (c) 2026 by /Michela Pollini.</p>
+    </div>
+</footer>
+
+<script>
+function toggleSidebar() {
+    var sidebar = document.getElementById("sidebar");
+    var overlay = document.getElementById("overlay");
+    var hamburgerIcon = document.querySelector(".hamburger-icon");
+    
+    if (sidebar.classList.contains("active")) {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+        hamburgerIcon.style.display = "flex";
+    } else {
+        sidebar.classList.add("active");
+        overlay.classList.add("active");
+        hamburgerIcon.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>

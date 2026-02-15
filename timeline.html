@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Timeline - Giacomo Leopardi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<div class="hamburger-menu" onclick="toggleSidebar()">
+    <div class="hamburger-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<div class="sidebar" id="sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">×</button>
+    <h2>Menu</h2>
+    <ul>
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="collezione.html"><i class="fa-solid fa-book"></i> La collezione</a></li>
+        <li><a href="vita.html"><i class="fa-solid fa-user"></i> La vita di Giacomo Leopardi</a></li>
+        <li><a href="mappa.html"><i class="fa-solid fa-map-location-dot"></i> Esplora i luoghi</a></li>
+        <li><a href="timeline.html"><i class="fa-solid fa-clock"></i> Naviga nel tempo</a></li>
+        <li><a href="dati.html"><i class="fa-solid fa-chart-simple"></i> Dati</a></li>
+    </ul>
+</div>
+
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<header>
+    <h1>Naviga nel Tempo</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="collezione.html">La collezione</a>
+    <a href="vita.html">La vita</a>
+    <a href="mappa.html">I luoghi</a>
+    <a href="timeline.html">Naviga nel tempo</a>
+    <a href="dati.html">Dati</a>
+</nav>
+
+<div class="timeline-intro">
+    <h2>Cronologia delle Opere</h2>
+    <p>Esplora le opere di Giacomo Leopardi in ordine cronologico, dalla giovinezza fino agli ultimi anni.</p>
+</div>
+
+
+<div class="timeline-container"> 
+    
+    <div class="timeline-item">
+        <div class="timeline-year">1819</div>
+        <div class="timeline-card" onclick="togglePoem(this)">
+            <h3>L'infinito</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Infinito</p>
+            </div>   
+            <span class="timeline-tag canti">Canti</span>
+            <div class="poem-content">
+                <hr>
+                <p class="poem-text">
+                   Sempre caro mi fu quest'ermo colle,<br>
+                   E questa siepe, che da tanta parte<br>
+                   Dell'ultimo orizzonte il guardo esclude.<br>
+                   Ma sedendo e mirando, interminati<br>
+                   Spazi di là da quella, e sovrumani<br>
+                   Silenzi, e profondissima quïete<br>
+                   Io nel pensier mi fingo; ove per poco<br>
+                   Il cor non si spaura. E come il vento<br>
+                   Odo stormir tra queste piante, io quello<br>
+                   Infinito silenzio a questa voce<br>
+                   Vo comparando: e mi sovvien l'eterno,<br>
+                   E le morte stagioni, e la presente<br>
+                   E viva, e il suon di lei. Così tra questa<br>
+                   Immensità s'annega il pensier mio:<br>
+                   E il naufragar m'è dolce in questo mare.
+                 </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1819</div>
+        <div class="timeline-card" onclick="togglePoem(this)">
+            <h3>Alla luna</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Memoria, Giovinezza</p>
+            </div>
+            <span class="timeline-tag canti">Canti</span>
+            <div class="poem-content">
+                <hr>
+                <p class="poem-text">
+                   O graziosa luna, io mi rammento<br>
+                   Che, or volge l’anno, sovra questo colle<br>
+                   Io venia pien d’angoscia a rimirarti:<br>
+                   E tu pendevi allor su quella selva<br>
+                   Siccome or fai, che tutta la rischiari.<br>
+                   Ma nebuloso e tremulo dal pianto<br>
+                   Che mi sorgea sul ciglio, alle mie luci<br>
+                   Il tuo volto apparia, che travagliosa<br>
+                   Era mia vita: ed è, nè cangia stile,<br>
+                   O mia diletta luna. E pur mi giova<br>
+                   La ricordanza, e il noverar l’etate<br>
+                   Del mio dolore. Oh come grato occorre<br>
+                   Nel tempo giovanil, quando ancor lungo<br>
+                   La speme e breve ha la memoria il corso,<br>
+                   Il rimembrar delle passate cose,<br>
+                   Ancor che triste, e che l’affanno duri!<br>
+                 </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1820</div>
+        <div class="timeline-card">
+            <h3>La sera del dì di festa</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Pessimismo cosmico, Caducità del tempo</p>
+            </div>
+            <span class="timeline-tag canti">Canti</span>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1822</div>
+        <div class="timeline-card">
+            <h3>L'ultimo canto di Saffo</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Suicidio</p>
+            </div>
+            <span class="timeline-tag canti">Canti</span>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1824</div>
+        <div class="timeline-card">
+            <h3>Dialogo della Terra e della Luna</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Infelicità universale, Pessimismo cosmico</p>
+            </div>
+            <span class="timeline-tag operette">Operette morali</span>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1824</div>
+        <div class="timeline-card">
+            <h3>La scommessa di Prometeo</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Crudeltà e indifferenza della natura, Infelicità innata, Pessimismo antropologico </p>
+            </div>
+            <span class="timeline-tag operette">Operette morali</span>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1824</div>
+        <div class="timeline-card">
+            <h3>Dialogo della Natura e di un Islandese</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Crudeltà e indifferenza della natura, Pessimismo cosmico</p>
+            </div>
+            <span class="timeline-tag operette">Operette morali</span>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1824</div>
+        <div class="timeline-card">
+            <h3>Dialogo di Cristoforo Colombo e Pietro Gutierrez</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Noia, Illusione, Conoscienza</p>
+            </div>
+            <span class="timeline-tag operette">Operette morali</span>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1824</div>
+        <div class="timeline-card">
+            <h3>Elogio degli uccelli</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Natura, Infelicità esistenziale</p>
+            </div>
+            <span class="timeline-tag operette">Operette morali</span>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1824</div>
+        <div class="timeline-card">
+            <h3>Cantico del gallo silvestre</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Pessimismo cosmico, Illusioni</p>
+            </div>
+            <span class="timeline-tag operette">Operette morali</span>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1828</div>
+        <div class="timeline-card">
+            <h3>A Silvia</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Memoria, giovinezza</p>
+            </div>
+            <span class="timeline-tag canti">Canti</span>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1829</div>
+        <div class="timeline-card">
+            <h3>La quiete dopo la tempesta</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Natura, Illusione</p>
+            </div>
+            <span class="timeline-tag canti">Canti</span>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1829</div>
+        <div class="timeline-card">
+            <h3>Il sabato del villaggio</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Attesa della felicità, illusione</p>
+            </div>
+            <span class="timeline-tag canti">Canti</span>
+        </div>
+    </div>
+
+    <div class="timeline-item">
+        <div class="timeline-year">1832</div>
+        <div class="timeline-card">
+            <h3>Dialogo di Tristano e di un amico</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Pessimismo cosmico, Critica al progresso, Infelicità umana</p>
+            </div>
+            <span class="timeline-tag operette">Operette morali</span>
+        </div>
+    </div>
+
+</div>
+
+<footer>
+    <div class="footer">
+    <p><a href="web-project-plan.html">Web Project Plan</a>|<a href="#" title="Credits">Credits</a> | <a href="#" title="Licenze">Licenze</a></p>
+    <p>© Copyright (c) 2026 by /Michela Pollini.</p>
+    </div>
+</footer>
+
+<script>
+function toggleSidebar() {
+    var sidebar = document.getElementById("sidebar");
+    var overlay = document.getElementById("overlay");
+    var hamburgerIcon = document.querySelector(".hamburger-icon");
+    
+    if (sidebar.classList.contains("active")) {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+        hamburgerIcon.style.display = "flex";
+    } else {
+        sidebar.classList.add("active");
+        overlay.classList.add("active");
+        hamburgerIcon.style.display = "none";
+    }
+}
+function togglePoem(card) {
+    
+    if (card.classList.contains("expanded")) {
+        card.classList.remove("expanded");
+    } 
+
+    else {
+        card.classList.add("expanded");
+    }
+}
+</script>
+
+</body>
+</html>

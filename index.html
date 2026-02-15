@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collezione Digitale – Giacomo Leopardi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+<div class="hamburger-menu" onclick="toggleSidebar()">
+    <div class="hamburger-icon">
+        <span></span>
+        <span></span>  
+        <span></span>
+    </div>
+</div>
+<div class="sidebar" id="sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">×</button>
+    <h2>Menu</h2>
+    <ul>
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="collezione.html"><i class="fa-solid fa-book"></i> La collezione</a></li>
+        <li><a href="vita.html"><i class="fa-solid fa-user"></i> La vita di Giacomo Leopardi</a></li>
+        <li><a href="mappa.html"><i class="fa-solid fa-map-location-dot"></i> Esplora i luoghi</a></li>
+        <li><a href="timeline.html"><i class="fa-solid fa-clock"></i> Naviga nel tempo</a></li>
+        <li><a href="dati.html"><i class="fa-solid fa-chart-simple"></i> Dati</a></li>
+    </ul>
+</div>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<header>
+    <h1>Collezione Digitale delle Opere di Giacomo Leopardi</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="collezione.html">La collezione</a>
+    <a href="vita.html">La vita</a>
+    <a href="mappa.html">I luoghi</a>
+    <a href="timeline.html">Naviga nel tempo</a>
+    <a href="dati.html">Dati</a>
+    <div class="login-container">
+    <form action="/action_page.php">
+      <input type="text" placeholder="Username" name="username">
+      <input type="text" placeholder="Password" name="psw">
+      <button type="submit">Login</button>
+    </form>
+    </div>
+</nav>
+
+<div class="hero"> 
+    <img src="IMG/leopardi.jpg" alt="Ritratto Giacomo Leopardi" class="hero-img">
+    <h2>“Sempre caro mi fu quest’ermo colle…”</h2> 
+    <p>Un viaggio digitale tra poesia, pensiero e infinito</p> 
+</div>
+
+<div>
+    <h2>Il sito</h2>
+    <p>
+        Questo sito nasce con l’obiettivo di raccogliere, organizzare e valorizzare le principali opere di 
+        <strong>Giacomo Leopardi</strong> attraverso una collezione digitale strutturata 
+        in due grandi nuclei fondamentali: <em>Operette morali</em> e <em>Canti</em>.<br>
+        Il percorso proposto accompagna il visitatore in un <strong>viaggio</strong> all'interno dello scrittoio leopardiano, offrendo uno sguardo ravvicinato su 14 opere selezionate che rappresentano alcuni dei <strong>momenti più significativi della sua riflessione poetica e filosofica.</strong>
+        Dalla lirica dell'infinito e della momoria alle prose dialogiche cariche di ironia e disincanto, il catalogo intende restituire la complessità e la profondità del pensiero leopardiano. 
+    </p>
+    <p>
+        Ogni opera è presentata attraverso un sistema di metadati che consente di esplorarne in modo chiaro e immediato il genere, i temi principali e l'anno di composizione.
+        Il risultato è uno spazio digitale pensato per avvicinare il lettore contemporaneo a uno dei più grandi autori dell'Ottocento italiano.
+    </p>
+</div>
+
+<div>
+    <h2>Esplora la Collezione</h2>
+    <ul>
+        <li>Esplora la collezione tra le <strong>Operette morali</strong> e tra i <strong>Canti</strong></li>
+        <li>Naviga tra le opere attraverso il tempo</li>
+        <li>Immergiti nella vita di Giacomo Leopardi</li>
+    </ul>
+    <a href="collezione.html" class="button">Vai alla Collezione</a>
+    <a href="timeline.html" class="button">Vai alla linea del tempo</a>
+    <a href="vita.html" class="button">Vai alla vita di Giacomo Leopardi</a>
+</div>
+
+<footer>
+    <div class="footer">
+    <p><a href="web-project-plan.html">Web Project Plan</a>|<a href="#" title="Credits">Credits</a> | <a href="#" title="Licenze">Licenze</a></p>
+    <p>© Copyright (c) 2026 by /Michela Pollini.</p>
+    </div>
+</footer>
+<script>
+function toggleSidebar() {
+    var sidebar = document.getElementById("sidebar");
+    var overlay = document.getElementById("overlay");
+    var hamburgerIcon = document.querySelector(".hamburger-icon");
+    
+    if (sidebar.classList.contains("active")) {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+        hamburgerIcon.style.display = "flex";  
+    } 
+    
+    else {
+        sidebar.classList.add("active");
+        overlay.classList.add("active");
+        hamburgerIcon.style.display = "none";  
+    }
+}
+</script>
+</body>
+</html>

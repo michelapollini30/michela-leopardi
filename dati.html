@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dati – Giacomo Leopardi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<!-- MENU HAMBURGER -->
+<div class="hamburger-menu" onclick="toggleSidebar()">
+    <div class="hamburger-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">×</button>
+    <h2>Menu</h2>
+    <ul>
+       <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+       <li><a href="collezione.html"><i class="fa-solid fa-book"></i> La collezione</a></li>
+       <li><a href="vita.html"><i class="fa-solid fa-user"></i> La vita di Giacomo Leopardi</a></li>
+       <li><a href="mappa.html"><i class="fa-solid fa-map-location-dot"></i> Esplora i luoghi</a></li>
+       <li><a href="timeline.html"><i class="fa-solid fa-clock"></i> Naviga nel tempo</a></li>
+       <li><a href="dati.html"><i class="fa-solid fa-chart-simple"></i> Dati</a></li>
+    </ul>
+</div>
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<header>
+    <h1>Dati della Collezione</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="collezione.html">La collezione</a>
+    <a href="vita.html">La vita</a>
+    <a href="mappa.html">I luoghi</a>
+    <a href="timeline.html">Naviga nel tempo</a>
+    <a href="dati.html">Dati</a>
+</nav>
+
+<div class="data-intro">
+    <h2>Metadati delle Opere</h2>
+    <p>Esplora i dati strutturati della collezione. <br> Puoi anche scaricare il file CSV completo.</p>
+    
+    <a href="CSV.csv" download class="button csv-download">
+        📥 Scarica CSV
+    </a>
+</div>
+
+<div class="table-container">
+    <table class="data-table">
+        <thead>
+            <tr>
+                <th>Titolo</th>
+                <th>Autore</th>
+                <th>Data</th>
+                <th>Tipologia</th>
+                <th>Genere</th>
+                <th>Temi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>L'ultimo canto di Saffo</td>
+                <td>Giacomo Leopardi</td>
+                <td>1822</td>
+                <td>Canti</td>
+                <td>Poesia</td>
+                <td>Suicidio</td>
+            </tr>
+            <tr>
+                <td>L'infinito</td>
+                <td>Giacomo Leopardi</td>
+                <td>1819</td>
+                <td>Canti</td>
+                <td>Poesia</td>
+                <td>Infinito</td>
+            </tr>
+            <tr>
+                <td>La sera del dì di festa</td>
+                <td>Giacomo Leopardi</td>
+                <td>1820</td>
+                <td>Canti</td>
+                <td>Poesia</td>
+                <td>Pessimismo cosmico, Caducità del tempo</td>
+            </tr>
+            <tr>
+                <td>Alla Luna</td>
+                <td>Giacomo Leopardi</td>
+                <td>1819</td>
+                <td>Canti</td>
+                <td>Poesia</td>
+                <td>Memorie, Giovinezza</td>
+            </tr>
+            <tr>
+                <td>A Silvia</td>
+                <td>Giacomo Leopardi</td>
+                <td>1828</td>
+                <td>Canti</td>
+                <td>Poesia</td>
+                <td>Memoria, Giovinezza</td>
+            </tr>
+            <tr>
+                <td>La queiete dopo la tempesta</td>
+                <td>Giacomo Leopardi</td>
+                <td>1829</td>
+                <td>Canti</td>
+                <td>Poesia</td>
+                <td>Natura, Illusione</td>
+            </tr>
+            <tr>
+                <td>Il sabato del villaggio</td>
+                <td>Giacomo Leopardi</td>
+                <td>1829</td>
+                <td>Canti</td>
+                <td>Poesia</td>
+                <td>Attesa della felicità, Illusione</td>
+            </tr>
+            <tr>
+                <td>Dialogo della Terra e della Luna</td>
+                <td>Giacomo Leopardi</td>
+                <td>1824</td>
+                <td>Operette morali</td>
+                <td>Prosa</td>
+                <td>Infelicità universale, Pessimismo cosmico</td>
+            </tr>
+            <tr>
+                <td>La scommessa di Prometeo</td>
+                <td>Giacomo Leopardi</td>
+                <td>1824</td>
+                <td>Operette morali</td>
+                <td>Prosa</td>
+                <td>Crudeltà e indifferenza della Natura, Infelicità innata, Pessimismo antropologico</td>
+            </tr>
+            <tr>
+                <td>Dialogo della Natura e di un Islandese</td>
+                <td>Giacomo Leopardi</td>
+                <td>1824</td>
+                <td>Operette morali</td>
+                <td>Prosa</td>
+                <td>Crudeltà e indifferenza della Natura, Pessimismo cosmico</td>
+            </tr>
+            <tr>
+                <td>Dialogo di Cristoforo Colombo e Pietro Gutierrez</td>
+                <td>Giacomo Leopardi</td>
+                <td>1824</td>
+                <td>Operette morali</td>
+                <td>Prosa</td>
+                <td>Noia, Illusione, Conoscienza</td>
+            </tr>
+            <tr>
+                <td>Elogio agli uccelli</td>
+                <td>Giacomo Leopardi</td>
+                <td>1824</td>
+                <td>Operette morali</td>
+                <td>Prosa</td>
+                <td>Natura, Infelicità esistenziale</td>
+            </tr>
+            <tr>
+                <td>Cantico del gallo silvestre</td>
+                <td>Giacomo Leopardi</td>
+                <td>1824</td>
+                <td>Operette morali</td>
+                <td>Prosa</td>
+                <td>Pessimismo cosmico, Illusioni</td>
+            </tr>
+            <tr>
+                <td>Dialogo di Tristano e di un amico</td>
+                <td>Giacomo Leopardi</td>
+                <td>1832</td>
+                <td>Operette morali</td>
+                <td>Prosa</td>
+                <td>Pessimismo cosmico, Critica al progresso, Infelicità umana</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<footer>
+    <div class="footer">
+    <p><a href="web-project-plan.html">Web Project Plan</a>|<a href="#" title="Credits">Credits</a> | <a href="#" title="Licenze">Licenze</a></p>
+    <p>© Copyright (c) 2026 by /Michela Pollini.</p>
+    </div>
+</footer>
+
+<script>
+function toggleSidebar() {
+    var sidebar = document.getElementById("sidebar");
+    var overlay = document.getElementById("overlay");
+    var hamburgerIcon = document.querySelector(".hamburger-icon");
+    
+    if (sidebar.classList.contains("active")) {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+        hamburgerIcon.style.display = "flex";
+    } else {
+        sidebar.classList.add("active");
+        overlay.classList.add("active");
+        hamburgerIcon.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>

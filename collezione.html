@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collezione – Giacomo Leopardi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <!-- contenitore del MENU HAMBURGER -->
+<div class="hamburger-menu" onclick="toggleSidebar()">
+    <div class="hamburger-icon">
+        <span></span>
+        <span></span>   
+        <span></span>
+    </div>
+</div>
+
+<div class="sidebar" id="sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">×</button>
+    <h2>Menu</h2>
+    <ul>
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="collezione.html"><i class="fa-solid fa-book"></i> La collezione</a></li>
+        <li><a href="vita.html"><i class="fa-solid fa-user"></i> La vita di Giacomo Leopardi</a></li>
+        <li><a href="mappa.html"><i class="fa-solid fa-map-location-dot"></i> Esplora i luoghi</a></li>
+        <li><a href="timeline.html"><i class="fa-solid fa-clock"></i> Naviga nel tempo</a></li>
+        <li><a href="dati.html"><i class="fa-solid fa-chart-simple"></i> Dati</a></li>
+    </ul>
+</div>
+
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+<header>
+    <h1>Collezione Digitale delle Opere di Giacomo Leopardi</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="collezione.html">La collezione</a>
+    <a href="vita.html">La vita</a>
+    <a href="mappa.html">I luoghi</a>
+    <a href="timeline.html">Naviga nel tempo</a>
+    <a href="dati.html">Dati</a>
+</nav>
+
+<div class="collection-intro">
+    <h2>Esplora le Opere</h2>
+    <p>Scopri la collezione completa divisa in due nuclei principali: i <strong>Canti</strong> e le <strong>Operette morali</strong>.</p>
+</div>
+
+<!-- Tab Navigation -->
+<div class="tabs">
+    <button class="tab-button active" onclick="openTab(event, 'canti')">Canti</button>   
+    <button class="tab-button" onclick="openTab(event, 'operette')">Operette morali</button>
+</div>
+
+<!-- Tab Content: Canti -->
+<div id="canti" class="tab-content active">
+    <h2>I Canti</h2>
+    <p class="tab-description">Raccolta poetica che che riassume l'intera evoluzione del suo pensiero e della sua poetica,<br> spaziando dai primi componimenti civili agli idilli, fino alle riflessioni filosofiche della maturità.<br>
+    È un viaggio lirico ed esistenziale che fonde emozioni personali, riflessione filosofica,<br>romanticismo e un profondo pessimismo.<br>
+    I temi più ricorrenti che possiamo osservare:<br> 
+    <strong>Pessimismo e infelicità umana</strong><br>
+    <strong>La Natura Matrigna</strong><br>
+    <strong>Ricordo</strong>, <strong>Illusione</strong> e <strong>Infinito</strong><br>
+    <strong>Amore</strong>, <strong>Morte</strong> e <strong>Solitudine</strong>
+    </p>
+    
+    <div class="cards-container">
+        <div class="card" onclick="togglePoem(this)">
+            <h3>L'ultimo canto di Saffo</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1822</p>
+                <p><strong>Tipologia:</strong> Canti</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Suicidio</p>
+            </div>
+            <div class="poem-content">
+                <hr>
+                <p class="poem-text">
+                   Placida notte, e verecondo raggio<br>
+                   Della cadente luna; e tu che spunti<br>
+                   Placida notte, e verecondo raggio<br>
+                   Della cadente luna; e tu che spunti<br>
+                   Fra la tacita selva in su la rupe,<br>
+                   Nunzio del giorno; oh dilettose e care<br>
+                   Mentre ignote mi fur l’erinni e il fato,<br>
+                   Sembianze agli occhi miei; già non arride<br>
+                   Spettacol molle ai disperati affetti.<br>
+                   Noi l’insueto allor gaudio ravviva<br>
+                   Quando per l’etra liquido si volve<br>
+                   E per li campi trepidanti il flutto<br>
+                   Polveroso de’ Noti, e quando il carro,<br>
+                   Grave carro di Giove a noi sul capo,<br>
+                   Tonando, il tenebroso aere divide.<br>
+                   Noi per le balze e le profonde valli<br>
+                   Natar giova tra’ nembi, e noi la vasta<br>
+                   Fiume alla dubbia sponda<br>
+                   Il suono e la vittrice ira dell’onda.<br>
+                   Bello il tuo manto, o divo cielo, e bella<br>
+                   Sei tu, rorida terra. Ahi di cotesta<br>
+                   Infinita beltà parte nessuna<br>
+                   Alla misera Saffo i numi e l’empia<br>
+                   Sorte non fenno. A’ tuoi superbi regni<br>
+                   Vile, o natura, e grave ospite addetta,<br>
+                   E dispregiata amante, alle vezzose<br>
+                   Tue forme il core e le pupille invano<br>
+                   Supplichevole intendo. A me non ride<br>
+                   L’aprico margo, e dall’eterea porta<br>
+                   Il mattutino albor; me non il canto<br>
+                   De’ colorati augelli, e non de’ faggi<br>
+                   Il murmure saluta: e dove all’ombra<br>
+                   Degl’inchinati salici dispiega<br>
+                   Candido rivo il puro seno, al mio<br>
+                   Lubrico piè le flessuose linfe<br>
+                   Disdegnando sottragge,<br>
+                   E preme in fuga l’odorate spiagge.<br>
+                   Qual fallo mai, qual sì nefando eccesso<br>
+                   Macchiommi anzi il natale, onde sì torvo<br>
+                   Il ciel mi fosse e di fortuna il volto?<br>
+                   In che peccai bambina, allor che ignara<br>
+                   Di misfatto è la vita, onde poi scemo<br>
+                   Di giovanezza, e disfiorato, al fuso<br>
+                   Dell’indomita Parca si volvesse<br>
+                   Il ferrigno mio stame? Incaute voci<br>
+                   Spande il tuo labbro: i destinati eventi<br>
+                   Move arcano consiglio. Arcano è tutto,<br>
+                   Fuor che il nostro dolor. Negletta prole<br>
+                   Nascemmo al pianto, e la ragione in grembo<br>
+                   De’ celesti si posa. Oh cure, oh speme<br>
+                   De’ più verd’anni! Alle sembianze il Padre,<br>
+                   Alle amene sembianze eterno regno<br>
+                   Diè nelle genti; e per virili imprese,<br>
+                   Per dotta lira o canto,<br>
+                   Virtù non luce in disadorno ammanto.<br>
+                   Morremo. Il velo indegno a terra sparto,<br>
+                   Rifuggirà l’ignudo animo a Dite,<br>
+                   E il crudo fallo emenderà del cieco<br>
+                   Dispensator de’ casi. E tu cui lungo<br>
+                   Amore indarno, e lunga fede, e vano<br>
+                   D’implacato desio furor mi strinse,<br>
+                   Vivi felice, se felice in terra<br>
+                   Visse nato mortal. Me non asperse<br>
+                   Del soave licor del doglio avaro<br>
+                   Giove, poi che perìr gl’inganni e il sogno<br>
+                   Della mia fanciullezza. Ogni più lieto<br>
+                   Giorno di nostra età primo s’invola.<br>
+                   Sottentra il morbo, e la vecchiezza, e l’ombra<br>
+                   Della gelida morte. Ecco di tante<br>
+                   Sperate palme e dilettosi errori,<br>
+                   Il Tartaro m’avanza; e il prode ingegno<br>
+                   Han la tenaria Diva,<br>
+                   E l’atra notte, e la silente riva.<br>
+             </p>
+            </div>
+        </div>
+        <div class="card" onclick="togglePoem(this)">
+            <h3>L'infinito</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1819</p>
+                <p><strong>Tipologia:</strong> Canti</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Infinito</p>
+            </div>
+            <div class="poem-content">
+                <hr>
+                <p class="poem-text">
+                   Sempre caro mi fu quest'ermo colle,<br>
+                   E questa siepe, che da tanta parte<br>
+                   Dell'ultimo orizzonte il guardo esclude.<br>
+                   Ma sedendo e mirando, interminati<br>
+                   Spazi di là da quella, e sovrumani<br>
+                   Silenzi, e profondissima quïete<br>
+                   Io nel pensier mi fingo; ove per poco<br>
+                   Il cor non si spaura. E come il vento<br>
+                   Odo stormir tra queste piante, io quello<br>
+                   Infinito silenzio a questa voce<br>
+                   Vo comparando: e mi sovvien l'eterno,<br>
+                   E le morte stagioni, e la presente<br>
+                   E viva, e il suon di lei. Così tra questa<br>
+                   Immensità s'annega il pensier mio:<br>
+                   E il naufragar m'è dolce in questo mare.
+                 </p>
+            </div>
+        </div>
+        <div class="card" onclick="togglePoem(this)">
+            <h3>La sera del dì di festa</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1820</p>
+                <p><strong>Tipologia:</strong> Canti</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Pessimismo cosmico, Caducità del tempo</p>
+            </div>
+            <div class="poem-content">
+                <hr>
+                <p class="poem-text">
+                   Dolce e chiara è la notte e senza vento,<br>
+                   E queta sovra i tetti e in mezzo agli orti<br>
+                   Posa la luna, e di lontan rivela<br>
+                   Serena ogni montagna. O donna mia,<br>
+                   Già tace ogni sentiero, e pei balconi<br>
+                   Rara traluce la notturna lampa:<br>
+                   Tu dormi, che t’accolse agevol sonno<br>
+                   Nelle tue chete stanze; e non ti morde<br>
+                   Cura nessuna; e già non sai nè pensi<br>
+                   Quanta piaga m’apristi in mezzo al petto.<br>
+                   Tu dormi: io questo ciel, che sì benigno<br>
+                   Appare in vista, a salutar m’affaccio,<br>
+                   E l’antica natura onnipossente,<br>
+                   Che mi fece all’affanno. A te la speme<br>
+                   Nego, mi disse, anche la speme; e d’altro<br>
+                   Non brillin gli occhi tuoi se non di pianto.<br>
+                   Questo dì fu solenne: or da’ trastulli<br>
+                   Prendi riposo; e forse ti rimembra<br>
+                   In sogno a quanti oggi piacesti, e quanti<br>
+                   Piacquero a te: non io, non già, ch’io speri,<br>
+                   Al pensier ti ricorro. Intanto io chieggo<br>
+                   Quanto a viver mi resti, e qui per terra<br>
+                   Mi getto, e grido, e fremo. Oh giorni orrendi<br>
+                   In così verde etate! Ahi, per la via<br>
+                   Odo non lunge il solitario canto<br>
+                   Dell’artigian, che riede a tarda notte,<br>
+                   Dopo i sollazzi, al suo povero ostello;<br>
+                   E fieramente mi si stringe il core,<br>
+                   A pensar come tutto al mondo passa,<br>
+                   E quasi orma non lascia. Ecco è fuggito<br>
+                   Il dì festivo, ed al festivo il giorno<br>
+                   Volgar succede, e se ne porta il tempo<br>
+                   Ogni umano accidente. Or dov’è il suono<br>
+                   Di que’ popoli antichi? or dov’è il grido<br>
+                   De’ nostri avi famosi, e il grande impero<br>
+                   Di quella Roma, e l’armi, e il fragorio<br>
+                   Che n’andò per la terra e l’oceano?<br>
+                   Tutto è pace e silenzio, e tutto posa<br>
+                   Il mondo, e più di lor non si ragiona.<br>
+                   Nella mia prima età, quando s’aspetta<br>
+                   Bramosamente il dì festivo, or poscia<br>
+                   Ch’egli era spento, io doloroso, in veglia,<br>
+                   Premea le piume; ed alla tarda notte<br>
+                   Un canto che s’udia per li sentieri<br>
+                   Lontanando morire a poco a poco,<br>
+                   Già similmente mi stringeva il core.<br>
+                 </p>
+            </div>
+        </div>
+        <div class="card" onclick="togglePoem(this)">
+            <h3>Alla luna</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1819</p>
+                <p><strong>Tipologia:</strong> Canti</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Memoria, Giovinezza</p>
+            </div>
+            <div class="poem-content">
+                <hr>
+                <p class="poem-text">
+                   O graziosa luna, io mi rammento<br>
+                   Che, or volge l’anno, sovra questo colle<br>
+                   Io venia pien d’angoscia a rimirarti:<br>
+                   E tu pendevi allor su quella selva<br>
+                   Siccome or fai, che tutta la rischiari.<br>
+                   Ma nebuloso e tremulo dal pianto<br>
+                   Che mi sorgea sul ciglio, alle mie luci<br>
+                   Il tuo volto apparia, che travagliosa<br>
+                   Era mia vita: ed è, nè cangia stile,<br>
+                   O mia diletta luna. E pur mi giova<br>
+                   La ricordanza, e il noverar l’etate<br>
+                   Del mio dolore. Oh come grato occorre<br>
+                   Nel tempo giovanil, quando ancor lungo<br>
+                   La speme e breve ha la memoria il corso,<br>
+                   Il rimembrar delle passate cose,<br>
+                   Ancor che triste, e che l’affanno duri!<br>
+                 </p>
+            </div>
+        </div>
+        <div class="card">
+            <h3>A Silvia</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1828</p>
+                <p><strong>Tipologia:</strong> Canti</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Memoria, giovinezza</p>
+            </div>
+        </div>
+        <div class="card">
+            <h3>La quiete dopo la tempesta</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1829</p>
+                <p><strong>Tipologia:</strong> Canti</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Natura, Illusione</p>
+            </div>
+        </div>  
+        <div class="card">
+            <h3>Il sabato del villaggio</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1829</p>
+                <p><strong>Tipologia:</strong> Canti</p>
+                <p><strong>Genere:</strong> Poesia</p>
+                <p><strong>Tema:</strong> Attesa della felicità, illusione</p>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="operette" class="tab-content">
+    <h2>Operette morali</h2>
+    <p class="tab-description">Raccolta di prose filosofiche, dialoghi e narrazioni satiriche che smontano<br>le illusioni umane, il progresso e l'antropocentrismo.<br>Attraverso ironia e uno stile classico, Leopardi espone il suo pessimismo cosmico,<br>la crudeltà della natura indifferente e l'infelicità strutturale dell'uomo. <br>
+    I temi più ricorrenti che possiamo osservare:<br> 
+    <strong>Pessimismo cosmico e Natura Matrigna</strong><br>
+    <strong>Infondatezza della Felicità e della Noia</strong><br>
+    <strong>Critica all'antropocentrismo</strong><br>
+    <strong>Illusione del Progresso</strong></p>
+    
+    <div class="cards-container">
+        <div class="card">
+            <h3>Dialogo della Terra e della Luna</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1824</p>
+                <p><strong>Tipologia:</strong> Operette morali</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Infelicità universale, Pessimismo cosmico</p>
+            </div>
+        </div>
+        <div class="card">
+            <h3>La scommessa di Prometeo</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1824</p>
+                <p><strong>Tipologia:</strong> Operette morali</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Crudeltà e indifferenza della natura, Infelicità innata, Pessimismo antropologico </p>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Dialogo della Natura e di un Islandese</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1824</p>
+                <p><strong>Tipologia:</strong> Operette morali</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Crudeltà e indifferenza della natura, Pessimismo cosmico</p>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Dialogo di Cristoforo Colombo e Pietro Gutierrez</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1824</p>
+                <p><strong>Tipologia:</strong> Operette morali</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Noia, Illusione, Conoscienza</p>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Elogio agli uccelli</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1824</p>
+                <p><strong>Tipologia:</strong> Operette morali</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Natura, Infelicità esistenziale</p>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Cantico del gallo silvestre</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1824</p>
+                <p><strong>Tipologia:</strong> Operette morali</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Pessimismo cosmico, Illusioni</p>
+            </div>
+        </div>
+        <div class="card">
+            <h3>Dialogo di Tristano e di un amico</h3>
+            <div class="metadata">
+                <p><strong>Autore:</strong> Giacomo Leopardi</p>
+                <p><strong>Anno:</strong> 1832</p>
+                <p><strong>Tipologia:</strong> Operette morali</p>
+                <p><strong>Genere:</strong> Prosa</p>
+                <p><strong>Tema:</strong> Pessimismo cosmico, Critica al progresso, Infelicità umana</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer">
+    <p><a href="../HTML/web-project-plan.html">Web Project Plan</a>|<a href="#" title="Credits">Credits</a> | <a href="#" title="Licenze">Licenze</a></p>
+    <p>© Copyright (c) 2026 by /Michela Pollini.</p>
+    </div>
+</footer>
+
+<script> 
+function openTab(evt, tabName) { 
+    var tabContents = document.getElementsByClassName("tab-content");
+    for (var i = 0; i < tabContents.length; i++) {
+        tabContents[i].classList.remove("active");
+    }
+    
+    var tabButtons = document.getElementsByClassName("tab-button");
+    for (var i = 0; i < tabButtons.length; i++) {
+        tabButtons[i].classList.remove("active"); 
+    }
+    
+    document.getElementById(tabName).classList.add("active");
+
+    evt.currentTarget.classList.add("active");
+}
+
+function togglePoem(card) {
+    if (card.classList.contains("expanded")) {
+        card.classList.remove("expanded");
+    } 
+    else {
+        card.classList.add("expanded");
+    }
+}
+function toggleSidebar() {
+    var sidebar = document.getElementById("sidebar");
+    var overlay = document.getElementById("overlay");
+    var hamburgerIcon = document.querySelector(".hamburger-icon");
+
+    if (sidebar.classList.contains("active")) {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+        hamburgerIcon.style.display = "flex";  
+    } 
+
+    else {
+        sidebar.classList.add("active");
+        overlay.classList.add("active");
+        hamburgerIcon.style.display = "none";  
+    }
+}
+</script>
+
+</body>
+</html>

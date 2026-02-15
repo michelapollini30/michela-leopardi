@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Project Plan - Collezione Leopardi</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+
+<div class="hamburger-menu" onclick="toggleSidebar()">
+    <div class="hamburger-icon">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+</div>
+
+<div class="sidebar" id="sidebar">
+    <button class="close-btn" onclick="toggleSidebar()">×</button>
+    <h2>Menu</h2>
+    <ul>
+       <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+       <li><a href="collezione.html"><i class="fa-solid fa-book"></i> La collezione</a></li>
+       <li><a href="vita.html"><i class="fa-solid fa-user"></i> La Vita di Giacomo Leopardi</a></li>
+       <li><a href="mappa.html"><i class="fa-solid fa-map-location-dot"></i> Esplora i luoghi</a></li>
+       <li><a href="timeline.html"><i class="fa-solid fa-clock"></i> Naviga nel tempo</a></li>
+       <li><a href="dati.html"><i class="fa-solid fa-chart-simple"></i> Dati</a></li>
+    </ul>
+</div>
+
+<div class="overlay" id="overlay" onclick="toggleSidebar()"></div>
+
+<header>
+    <h1>Web Project Plan</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="collezione.html">La collezione</a>
+    <a href="vita.html">La vita</a>
+    <a href="mappa.html">I luoghi</a>
+    <a href="timeline.html">Naviga nel tempo</a>
+    <a href="dati.html">Dati</a>
+</nav>
+
+<div class="project-plan-content">
+    
+    <section class="plan-section">
+        <div class="section-content">
+            <h2>Idea (Abstract)</h2>
+            <p>
+                Il progetto raccoglie le principali opere di Giacomo Leopardi suddivise in <strong>Operette morali</strong> 
+                e <strong>Canti</strong>. <br> Il sito permette di navigare tra le poesie, consultare le schede descrittive 
+                e accedere ai dati relativi a ciascun componimento attraverso un'interfaccia intuitiva e accessibile.
+            </p>
+            <p>
+                Per rendere la consultazione più interessante e più completa, sono presenti dei contenuti aggiuntivi quali: un breve approfondimento sulla vita dell'autore, suddivisa nelle sue fasi principali, un'analisi delle opere nel tempo e una mappa che consente di vedere gli spostamenti fatti dall'autore nel corso della sua vita.  
+                L'obiettivo è offrire una collezione digitale organizzata che valorizzi il patrimonio letterario 
+                leopardiano, rendendo le opere facilmente consultabili sia per studenti che per appassionati di letteratura.
+            </p>
+        </div>
+    </section>
+
+    <section class="plan-section">
+        <div class="section-content">
+            <h2>1. Brief</h2>
+            <h3>Finalità</h3>
+            <p>
+                Il sito nasce con l’obiettivo di presentare una collezione digitale delle principali opere di Giacomo Leopardi in modo chiaro, accessibile e scientificamente organizzato, per offrire uno strumento che faciliti lo studio e l’approfondimento di uno dei massimi autori dell’Ottocento italiano. Attraverso una selezione strutturata delle opere e una loro organizzazione secondo criteri tematici e cronologici, il sito intende mettere in evidenza l’evoluzione del pensiero filosofico e della poetica leopardiana, consentendo all’utente di coglierne le trasformazioni nel tempo e le connessioni interne. L’obiettivo non è soltanto raccogliere testi, ma costruire un percorso di consultazione consapevole che permetta di esplorare lo “scrittoio leopardiano” in modo sistematico, valorizzando la complessità dell’autore e rendendola accessibile attraverso gli strumenti offerti dall’ambiente digitale.
+            </p>
+            
+            <h3>Pubblico</h3>
+            <p>
+                Il sito è pensato principalmente per <strong>studenti</strong> delle scuole superiori e dell'università, 
+                <strong>ricercatori</strong>, <strong>docenti</strong> e <strong>appassionati di letteratura italiana</strong> 
+                interessati ad approfondire l'opera poetica e filosofica di Giacomo Leopardi.
+            </p>
+            
+            <h3>Accesso</h3>
+            <p>
+                Il sito presenta contenuti testuali accompagnati da immagini illustrative e metadati strutturati. 
+                È progettato per essere pienamente consultabile sia da <strong>desktop</strong> che da 
+                <strong>dispositivi mobile</strong> (tablet e smartphone), garantendo un'esperienza utente ottimale 
+                su tutti i dispositivi.
+            </p>
+            
+            <h3>Contenuti e dati</h3>
+            <p>
+                I testi delle poesie e delle operette morali, così come le informazioni biografiche e critiche, 
+                provengono da <strong>edizioni critiche riconosciute</strong>, <strong>edizioni scolastiche</strong> 
+                e <strong>risorse digitali di pubblico dominio</strong>. La informazioni relative a ciascuna opera sono state selezionate con attenzione, privilegiando materiali affidabili, e sono organizzate in modo sistematico per rendere più chiara la consultazione. Questa strutturazione dei dati consente una navigazione ordinata, permettendo all'utente di individuare rapidamente connessioni tematiche e cronologiche all'interno della produzione leopardiana.
+            </p>
+        </div>
+    </section>
+
+    <section class="plan-section">
+        <div class="section-content">
+            <h2>2. Benchmark</h2>
+            
+            <h3>Analisi di siti esistenti</h3>
+            <ol>
+                <li>
+                    <strong>Biblioteca Italiana</strong> (<a href="http://www.bibliotecaitaliana.it" target="_blank" style="color: #6b5b4d !important; text-decoration: none !important;">bibliotecaitaliana.it</a>)
+                    <p>
+                        Archivio digitale della letteratura italiana con testi completi, ha un pproccio enciclopedico 
+                        e archivistico tradizionale, con interfaccia poco orientata all'utente moderno.
+                    </p>
+                </li>
+                <li>
+                    <strong>Wikisource </strong> (<a href="https://it.wikisource.org" target="_blank" style="color: #6b5b4d !important; text-decoration: none !important;">it.wikisource.org</a>)
+                    <p>
+                        Biblioteca digitale con testi in pubblico dominio, ha una struttura molto 
+                        testuale, organizzazione per autore ma senza particolare attenzione ai metadati descrittivi 
+                        o alla navigazione tematica.
+                    </p>
+                </li>
+            </ol>
+            
+            <h3>Differenziazione del progetto</h3>
+            <p>
+                Questi siti presentano i contenuti in modo prevalentemente enciclopedico o archivistico, 
+                con strutture navigazionali lineari. Il presente progetto si distingue perché:
+            </p>
+            <ul>
+                <li>Organizza le opere come una <strong>collezione digitale strutturata</strong>, non come semplice archivio testuale</li>
+                <li>Suddivide chiaramente i contenuti per <strong>cicli poetici e generi letterari</strong></li>
+                <li>Arricchisce ogni opera con <strong>metadati descrittivi dettagliati</strong></li>
+                <li>Facilita la <strong>navigazione tematica e cronologica</strong> attraverso effetti e una linea del tempo</li>
+                <li>Offre un <strong>design moderno</strong></li>
+                <li>Integra <strong>visualizzazioni interattive</strong> (linea del tempo, mappa geografica) per contestualizzare le opere</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="plan-section">
+        <div class="section-content">
+            <h2>3. Struttura</h2>
+            
+            <h3>Mappa concettuale</h3>
+            <img src="IMG/Mappaconcettuale.jpg" alt="Mappa concettuale del sito" style="width: 500px !important; display: block; margin: 20px 0;">
+            <p>
+                L'organizzazione dei contenuti avviene attraverso pagine dedicate: alla vita, con integrazione di una mappa geografica che mostra i luoghi in cui l'auotore ha soggiornato, una linea del tempo che permette di esplorare le opere rispettando l'ordine cronologico di composizione e una raccolta dei testi in una serie di card che permettono di visualizzare i metadati di ognuna.
+            </p>
+            
+            
+            <h3>Schema</h3>
+            <img src="IMG/Schema.jpg" alt="Schema dell'architettura informativa" style="width: 500px !important; display: block; margin: 20px 0;">
+            <p>
+                Dalla pagina home dipendono tutte le pagine che si possono aprire, a partire dalla barra di navigazione centrale, che porta alle seguenti sezioni: 
+            </p>
+            <ul>
+                <li><strong>La collezione: </strong> dove attraverso due bottoni si aprono le rispettive sezioni dei canti e dele operette morali, cliccando su una card specifica si può entrare e leggere l'intera opera.</li>
+                <li><strong>La vita: </strong> che contiene una galleria di immagini e in cui si può leggere una breve biografia dell'autore.</li>
+                <li><strong>I luoghi: </strong> dove attraverso una mappa interattiva si possono vedere gli spostamenti dell'autore nel corso della sua vita, cliccando su un determinato luogo si può prendere visione del periodo in cui soggiornò e delle opere che sono state scritte.</li>
+                <li><strong>La linea del tempo: </strong> Comprende tutte le opere dell'autore in ordine cronologico, cliccando du una determinata opera, come nella collezione, si potrà vedere l'intera poesia.</li>
+                <li><strong>I dati: </strong> Viene data la possibilità di scaricare il file CVS e si può vedere la tabella di tutti i dati.</li>
+            </ul>
+            <p>
+                A disposizione dell'utente sono stati inseriti altri metodi di navigazione: un menù laterale e tre bottoni infondo alla pagina che portano alle pagine della collezione, della vita dell'autore e alla linea del tempo.
+            </p>
+
+            <h3>Categorie e Metadati</h3>
+            <div class="table-container">
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Titolo</th>
+                            <th>Autore</th>
+                            <th>Data</th>
+                            <th>Tipologia</th>
+                            <th>Genere</th>
+                            <th>Temi</th>
+                        </tr>
+                    </thead>
+                        <tr>
+                            <td>L'ultimo canto di Saffo</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1822</td>
+                            <td>Canti</td>
+                            <td>Poesia</td>
+                            <td>Suicidio</td>
+                        </tr>
+                        <tr>
+                            <td>L'infinito</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1819</td>
+                            <td>Canti</td>
+                            <td>Poesia</td>
+                            <td>Infinito</td>
+                        </tr>
+                         <tr>
+                            <td>La sera del dì di festa</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1820</td>
+                            <td>Canti</td>
+                            <td>Poesia</td>
+                            <td>Pessimismo cosmico, Caducità del tempo</td>
+                        </tr>
+                        <tr>
+                            <td>Alla Luna</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1819</td>
+                            <td>Canti</td>
+                            <td>Poesia</td>
+                            <td>Memorie, Giovinezza</td>
+                        </tr>
+                        <tr>
+                            <td>A Silvia</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1828</td>
+                            <td>Canti</td>
+                            <td>Poesia</td>
+                            <td>Memoria, Giovinezza</td>
+                        </tr>
+                        <tr>
+                            <td>La queiete dopo la tempesta</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1829</td>
+                            <td>Canti</td>
+                            <td>Poesia</td>
+                            <td>Natura, Illusione</td>
+                        </tr>
+                        <tr>
+                            <td>Il sabato del villaggio</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1829</td>
+                            <td>Canti</td>
+                            <td>Poesia</td>
+                            <td>Attesa della felicità, Illusione</td>
+                        </tr>
+                        <tr>
+                            <td>Dialogo della Terra e della Luna</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1824</td>
+                            <td>Operette morali</td>
+                            <td>Prosa</td>
+                            <td>Infelicità universale, Pessimismo cosmico</td>
+                        </tr>
+                        <tr>
+                            <td>La scommessa di Prometeo</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1824</td>
+                            <td>Operette morali</td>
+                            <td>Prosa</td>
+                            <td>Crudeltà e indifferenza della Natura, Infelicità innata, Pessimismo antropologico</td>
+                        </tr>
+                        <tr>
+                            <td>Dialogo della Natura e di un Islandese</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1824</td>
+                            <td>Operette morali</td>
+                            <td>Prosa</td>
+                            <td>Crudeltà e indifferenza della Natura, Pessimismo cosmico</td>
+                        </tr>
+                        <tr>
+                            <td>Dialogo di Cristoforo Colombo e Pietro Gutierrez</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1824</td>
+                            <td>Operette morali</td>
+                            <td>Prosa</td>
+                            <td>Noia, Illusione, Conoscienza</td>
+                        </tr>
+                        <tr>
+                            <td>Elogio agli uccelli</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1824</td>
+                            <td>Operette morali</td>
+                            <td>Prosa</td>
+                            <td>Natura, Infelicità esistenziale</td>
+                        </tr>
+                        <tr>
+                            <td>Cantico del gallo silvestre</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1824</td>
+                            <td>Operette morali</td>
+                            <td>Prosa</td>
+                            <td>Pessimismo cosmico, Illusioni</td>
+                        </tr>
+                        <tr>
+                            <td>Dialogo di Tristano e di un amico</td>
+                            <td>Giacomo Leopardi</td>
+                            <td>1832</td>
+                            <td>Operette morali</td>
+                            <td>Prosa</td>
+                            <td>Pessimismo cosmico, Critica al progresso, Infelicità umana</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>Ogni opera è descritta attraverso i seguenti metadati strutturati secondo le categorie in Dubline Core: DC.Title (titolo), DC.Creator (autore), DC.Date (data), DC.Type (tipologia), DC.Type (genere), DC.Subject (temi).</p>
+        </div>
+    </section>
+
+    <section class="plan-section">
+        <div class="section-content">
+            <h2>4. Layout</h2>
+            
+            <h3>Wireframe pagina index</h3>
+            <img src="IMG/Paginaindex.jpg" alt="Wireframe della pagina home" style="width: 500px !important; display: block; margin: 20px 0;">
+            <p>
+                L'architettura del sito si compone di alcuni elementi fissi, quali sono: il menù di navigazione principale laterale, che permette di muoversi all'interno di tutto il sito; la barra di navigazione centrale, che permette di esplorare le due pagine principali del sito e il piede di pagina, in cui risiede la metanavigazione che ci porta alle pagine delle licenze, dei crediti e al Web Project Plan. 
+                Il contenuto delle pagine cambia in base alla pagina corrente, nella specifica pagina index sono presenti due parti, una prima dove si nota l'intestazione della pagina con foto dell'autore e una frase di apertura accattivante, nella seconda troviamo una breve descrizione del sito e uno dei tre modi di navigazione presenti nella pagina.
+            </p>
+
+            <h3>Wirframe pagina di navigazione primaria</h3>
+            <img src="IMG/Vita.jpg" alt="Wireframe navigazione primaria" style="width: 500px !important; display: block; margin: 20px 0;">
+            <p> Nel menù laterale, cliccando su "La vita di Giacomo Leopardi si apre questa pagina di canale di navigazione primaria, nel corpo della pagina si può vedere una galleria di immagini relative all'autore, alla sua città natale e alla biblioteca del padre dove studiò. Inoltre scorrendo in giù nella pagina vediamo illustrati le tre fasi della vita di Leopardi, con un'accurata descrizione.</p>
+            
+            <h3>Wirframe pagina di navigazione secondaria:l'item</h3>
+            <img src="IMG/Item.jpg" alt="Wireframe pagina item" style="width: 500px !important; display: block; margin: 20px 0;">
+            <p>
+                Dopo essere entrati nel canale di navigazione primaria della collezione, cliccando su "La collezione" dal menù laterale a sinistra o dalla barra di navigazione centrale del sito, si possono consultare tutte le opere dell'autore sottoforma di card. 
+                Cliccando su una specifica card si vedrà il contenuto di essa dove viene messo a disposizione dell'utente il testo completo dell'opera in questione. 
+            </p>
+        </div>
+    </section>
+
+    <section class="plan-section">
+        <div class="section-content">
+            <h2>5. Usabilità</h2>
+            
+            <h3>Architettura</h3>
+            <ul>
+                <li>
+                    <strong>Orientamento:</strong>Menù di navigazione sempre visibile nella <strong>stessa posizione</strong> su tutte le pagine
+                </li>
+                <li>
+                    <strong>Gerarchia visiva:</strong> Sezioni distinte attraverso spaziatura, colori di sfondo 
+                    alternati e box contenitori ben definiti
+                </li>
+                <li>
+                    <strong>Feedback visivo:</strong> Tutti gli elementi interattivi (pulsanti, link, card) 
+                    forniscono feedback al passaggio del mouse tramite:
+                    <ul>
+                        <li>Cambio colore</li>
+                        <li>Sottolineatura dei link</li>
+                        <li>Effetto hover sulle card (sollevamento, ombra più marcata)</li>
+                        <li>Cursore a manina su elementi cliccabili</li>
+                    </ul>
+                </li>
+            </ul>
+            
+            <h3>Colori, icone e font</h3>
+            <p>La scelta dei colori è semplice ma efficace, richiama la carta antica e i toni caldi della letteratura classica. Rispetta tutti e tre i principi di contrasto, complementazione e vibrazione della teoris del collore nel web.
+            I colori che sono presenti sono tutti sui toni del marrone.</p>
+            
+            <h3>Aspetto e tipografia</h3>
+            <p>Il sito è progettato ricercando uno stile semplice, chiaro ma d'effetto.
+            Sono stati rispettati i parametri di usabilità: 
+            Uso di un font principale:</strong> è utilizzato lo stesso font in tutto il sito, le stesse dimensioni che variano in base alla gerarchia testuale del paragrafo e le stesse tonalità di colori tutti derivati del marrone. I testi risultano brevi, e ben disposti nella pagina, sono stati inseriti elementi che spezzano la scrittura lineare per creare un modello dinamico. </p>
+        </div>
+    </section>
+
+    <section class="plan-section">
+        <div class="section-content">
+            <h2>6. Servizi</h2>
+            <p> Sono stati messi a disposizione dell'utente percorsi alternativi ai soliti canali di navigazione. Come ad esempio una linea del tempo, per visionare le opere della collezione in ordine cronologico, non solo secondo la canonica distinzione per tipologia di opere che viene comunque messa a disposizione dell'utente per una lettura più chiara. 
+            Inoltre è stata anche inserita una mappa interattiva che permette di vedere nello spazio tutti gli spostamenti dell'autore e dove le opere descritte hanno messo le radici.</p>
+
+            <p><strong> L'interazione</strong> viene facilitata attraverso l'uso di strumenti come bottoni, che cambiano di stato al passaggio del mouse, Card, che possono essere espanse per analizzare tutto il contenuto e altri servizi che permettono di rendere più interattiva l'interfaccia. 
+            
+        </div>
+    </section>
+
+    <section class="plan-section">
+        <div class="section-content">
+            <h2>7. Bibliografia e Sitografia</h2>
+            
+            <h3>Fonti testuali</h3>
+            <ul>
+                <li>Leopardi, Giacomo. <em>Canti</em>. Edizione critica a cura di F. Gavazzeni e M. M. Lombardi. Milano: BUR, 2016.</li>
+                <li>Leopardi, Giacomo. <em>Operette morali</em>. A cura di Ottavio Besomi. Milano: Mondadori, 1979.</li>
+                <li>Damiani, Rolando. <em>All'apparir del vero. Vita di Giacomo Leopardi</em>. Milano: Mondadori, 1998.</li>
+            </ul>
+            
+            <h3>Risorse digitali</h3>
+            <ul>
+                <li><strong>Biblioteca Italiana:</strong> <a href="http://www.bibliotecaitaliana.it" target="_blank" style="color: #6b5b4d !important; text-decoration: none !important;">www.bibliotecaitaliana.it</a> - Testi digitalizzati delle opere</li>
+                <li><strong>Wikisource:</strong> <a href="https://it.wikisource.org/wiki/Autore:Giacomo_Leopardi" target="_blank" style="color: #6b5b4d !important; text-decoration: none !important;">it.wikisource.org/wiki/Autore:Giacomo_Leopardi</a> - Collezione completa in pubblico dominio</li>
+                <li><strong>LiBeR - Leopardi Biblioteca Elettronica di Recanati:</strong> Risorse critiche e biografiche</li>
+            </ul>
+            
+            <h3>Strumenti e tutorial</h3>
+            <ul>
+                <li><strong>W3Schools:</strong> <a href="https://www.w3schools.com" target="_blank" style="color: #6b5b4d !important; text-decoration: none !important;">www.w3schools.com</a> - Tutorial HTML, CSS, JavaScript</li>
+                <li><strong>Google Fonts:</strong> <a href="https://fonts.google.com" target="_blank" style="color: #6b5b4d !important; text-decoration: none !important;">fonts.google.com</a> - Tipografia web</li>
+                <li><strong>Leaflet:</strong> <a href="https://leafletjs.com" target="_blank" style="color: #6b5b4d !important; text-decoration: none !important;">leafletjs.com</a> - Documentazione mappe interattive</li>
+            </ul>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <div class="footer">
+    <p><a href="index.html">Torna alla Home</a>|<a href="#" title="Credits">Credits</a> | <a href="#" title="Licenze">Licenze</a></p>
+    <p>© Copyright (c) 2026 by /Michela Pollini.</p>
+    </div>
+</footer>
+
+<script>
+function toggleSidebar() {
+    var sidebar = document.getElementById("sidebar");
+    var overlay = document.getElementById("overlay");
+    var hamburgerIcon = document.querySelector(".hamburger-icon");
+    
+    if (sidebar.classList.contains("active")) {
+        sidebar.classList.remove("active");
+        overlay.classList.remove("active");
+        hamburgerIcon.style.display = "flex";
+    } else {
+        sidebar.classList.add("active");
+        overlay.classList.add("active");
+        hamburgerIcon.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>
+
